@@ -52,3 +52,10 @@ Full citation details for the accompanying article will be added once it has bee
 
 <img width="1448" height="1086" alt="ChatGPT Image May 24, 2026, 10_58_34 PM (4)" src="https://github.com/user-attachments/assets/1d3c6a55-06d0-41a1-913d-2e17bb8ed9cc" />
 
+
+
+## Zenodo archive and academic citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24893482.svg)](https://doi.org/10.5281/zenodo.24893482)
+
+Archontas, N. (2026). *Regulatory Spectrum — EU AI Governance Corpus Replication v1.3* (Version 1.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24893482
