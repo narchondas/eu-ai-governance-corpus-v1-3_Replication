@@ -44,9 +44,11 @@ Bird & Bird. (2026, May 21). AI Act and provisionally agreed AI Digital Omnibus:
 
 The notebook is released under the licence indicated in the LICENSE file. The EU documents remain subject to the conditions applying to the reuse of Commission and institutional material.
 
+*Note on EU_18. EU_18 is a consolidated reading version of the AI Act with the provisionally agreed Digital Omnibus, assembled by Bird & Bird LLP (21 May 2026). It is reproduced unchanged for replication purposes only and is not covered by the licence of this deposit. Original source: https://sites-twobirds.vuture.net/113/18356/uploads/eu-ai-act-reading-version-with-digital-omnibus.pdf*
+
 ## Citation
 
-Archontas, N. (2026). *EU AI governance artefact* [Computer software]. GitHub. https://github.com/narchondas/eu-ai-governance-artefact
+Archontas, N. (2026). *Regulatory Spectrum: EU AI governance corpus and replication notebook* (Version 1.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24893482
 
 Full citation details for the accompanying article will be added once it has been published.
 
